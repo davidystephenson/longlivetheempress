@@ -63,6 +63,15 @@ The later [Giustina replacement test](outbox/2026-11-21-1521-artworkProvenance/g
 This test is not a claim that she was a judge.
 The [artwork provenance catalogue](outbox/2026-11-21-1521-artworkProvenance/artworkProvenance.md) covers the current source images and records uncertain or mismatched identifications.
 
+## Print and play
+
+The [US Letter print and play](outbox/2026-11-22-1111-printAndPlay/longLiveTheEmpressLetter.pdf) uses the current [Murasaki Shikibu card](b/murasakiShikibu.svg) in Giustina Rocca's place.
+It has three sheets of unique cards, a fourth sheet with nine Joan of Arc copies, and two sheets for one full-size player board.
+Cards are 2.5 by 3.5 inches.
+The [player board sheets](outbox/2026-11-22-1111-printAndPlay/playerBoardLetter.pdf) are also available separately and join left to right to make a 16 by 10 inch board.
+The separate [central board sheets](outbox/2026-11-22-1111-printAndPlay/centralBoardLetter.pdf) form three columns and two rows at the original size, approximately 24 by 14.32 inches, with a quarter-inch overlap between adjacent sheets.
+Print single-sided at 100 percent or Actual size, trim the white borders, and tape the joins.
+
 ## Historical reference articles
 
 Choose secondary references that add a specific episode or question beyond what the character name and card role already tell the reader.
