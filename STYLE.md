@@ -24,10 +24,13 @@ Do not use `~` in a Markdown link target because Markdown renderers treat it as 
 The visible label may use a short form such as `~/athena/athena` when that is easier to scan, but the link target must stay absolute.
 Example: `[Athena](/home/david/athena/athena)`.
 
-Prefer letting each sentence be on its own line, with no empty lines between sentences in the same paragraph.
-This is advisory because URLs, initials, abbreviations, versions, and quoted/source text need judgment.
+Write each prose sentence on one physical source line.
+Never hard-wrap or reflow a sentence merely to keep it within a preferred column width.
+URLs, initials, abbreviations, versions, dialogue, and quoted or source text still require judgment about where a sentence actually ends.
 Do not pad the indentation of follow-up lines to match dashes or other meta characters.
-Keep a blank line between paragraphs.
+Use exactly one blank line between genuine paragraphs.
+Never insert an empty line merely because a sentence was added to an existing paragraph.
+Do not use two or more consecutive blank lines in prose.
 Do not reformat inside fenced code blocks.
 
 ## Titles

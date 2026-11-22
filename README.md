@@ -37,6 +37,41 @@ New inbox and outbox items are named `YYYY-MM-DD-HHMM-slug.md`, or a folder of t
 | [inbox/](inbox/) | User → agent. Task briefs named `YYYY-MM-DD-HHMM-slug.md` |
 | [outbox/](outbox/) | Agent may create files, and you own the queue. Named `YYYY-MM-DD-HHMM-slug.md`. Agent does not triage unprompted. |
 
+## Character and artwork selection
+
+Before proposing a replacement character or epithet, read the character names and roles in the current [deck](b/cards.svg) and individual card SVGs in [b/](b/).
+Exclude an existing character even when proposing a different epithet, and check whether another character already occupies the proposed role.
+Use the actual card files for this check, not a remembered roster.
+Evaluate the character, role, artwork identification, and artwork date together before presenting a replacement as suitable.
+A modern reconstruction, a modern copy, or an unsupported date does not establish qualifying historical art.
+Return accessible artwork and a museum or catalogue record, not a character-only lead.
+The user handles card construction.
+Keep replacement research focused on characters, thematic fit, artwork, and source verification, and do not create card layouts or renders unless explicitly asked.
+For the Sayyida replacement search, retain the user's requirements of a non-white woman with a relevant career before 1800, a life and career based in Europe, Africa, or Asia, and existing historical artwork.
+American figures do not qualify on birthplace or ancestry alone.
+Mentewab already occupies the Regent role.
+Nur Jahan is already [the Conspirator](b/nurJahan.svg) and is excluded from the replacement shortlist.
+Begum Samru, the Mercenary, is the leading researched candidate, using the user-proposed [Louvre portrait by Jivan Ram, 1830–1836](https://collections.louvre.fr/ark:/53355/cl010321503).
+Murasaki Shikibu, the Novelist, with Tsukioka Yoshitoshi’s 1876 portrait from Mirror of Women, Ancient and Modern is an art-approved candidate, but the replacement remains unresolved because her theme does not explain the current coin power.
+Keep the existing power fixed during the next character search.
+A proposed replacement must have a concrete thematic reason for converting the highest played rank into coins, as piracy supplied plunder for Sayyida.
+Preserve the feminist character concept by foregrounding the woman’s own authority, command, or enterprise.
+Hanaōgi was rejected because the proposed patronage framing did not meet that character concept.
+The standalone card is [murasakiShikibu.svg](b/murasakiShikibu.svg), with a [rendered PNG](b/murasakiShikibu.png) and [original artwork](sources/murasakiShikibu.jpg).
+The artwork record is [Museum of Fine Arts, Boston, accession 11.45575](https://collections.mfa.org/objects/498526).
+The later [Giustina replacement test](outbox/2026-11-21-1521-artworkProvenance/giustinaMurasakiTest.png) places the same historical print in rank 8 with the existing palace power and calls Murasaki the Novelist.
+This test is not a claim that she was a judge.
+The [artwork provenance catalogue](outbox/2026-11-21-1521-artworkProvenance/artworkProvenance.md) covers the current source images and records uncertain or mismatched identifications.
+
+## Historical reference articles
+
+Choose secondary references that add a specific episode or question beyond what the character name and card role already tell the reader.
+Use concise labels naming the event, institution, work, or controversy substantially discussed by the linked article, instead of broad subject labels such as politics or trade.
+Give the published article title separately from any proposed card label.
+Evaluate the article and its label together, including what the woman herself does and how the episode supports her card role, rather than treating dramatic stakes alone as sufficient.
+Attribute retaliation and other actions to the people the evidence identifies.
+Retain source credibility and a supported connection to the character.
+
 ## Privacy
 
 Follow Eris outward leak gates.
