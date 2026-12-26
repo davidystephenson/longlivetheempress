@@ -12,9 +12,6 @@ A Pantheon-owned client-support folder does not grant authority over its externa
 ## Project creation
 
 When creating a Pantheon-owned project, follow the [project creation checklist](/home/david/pantheon/README.md#project-creation-flow).
-Verify the effective Codex model and reasoning effort against the recorded project-family defaults before declaring setup complete.
-Create any required `.codex/config.toml` override and confirm it is active in a trusted project layer.
-Project registration alone does not configure model defaults.
 
 ## Agent workspace boundary
 

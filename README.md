@@ -39,10 +39,17 @@ New inbox and outbox items are named `YYYY-MM-DD-HHMM-slug.md`, or a folder of t
 
 ## Character and artwork selection
 
-Before proposing a replacement character or epithet, read the character names and roles in the current [deck](b/cards.svg) and individual card SVGs in [b/](b/).
+Before recommending a character or card label, read the character names and roles in the current [deck](b/cards.svg) and individual card SVGs in [b/](b/).
 Exclude an existing character even when proposing a different epithet, and check whether another character already occupies the proposed role.
 Use the actual card files for this check, not a remembered roster.
-Evaluate the character, role, artwork identification, and artwork date together before presenting a replacement as suitable.
+Every character recommendation must include a strong, historically grounded card label, the short role or epithet beneath the character's name in the deck's "the X" form.
+Reject a candidate when no good label is available, even if her biography or artwork is appealing.
+Evaluate the character, label, artwork identification, date, and visual condition together before presenting a candidate as suitable.
+Inspect the actual reproduction and a plausible portrait crop at approximately card size before calling artwork usable.
+Reject a scene when the woman's face remains too small or indistinct to read clearly in that crop.
+Flag damage or image-quality limits that materially affect card use.
+Use only two-dimensional historical artwork, such as paintings, drawings, and prints.
+Statues and photographs of sculpture do not qualify.
 A modern reconstruction, a modern copy, or an unsupported date does not establish qualifying historical art.
 Return accessible artwork and a museum or catalogue record, not a character-only lead.
 The user handles card construction.
@@ -51,10 +58,13 @@ For the Sayyida replacement search, retain the user's requirements of a non-whit
 American figures do not qualify on birthplace or ancestry alone.
 Mentewab already occupies the Regent role.
 Nur Jahan is already [the Conspirator](b/nurJahan.svg) and is excluded from the replacement shortlist.
-Begum Samru, the Mercenary, is the leading researched candidate, using the user-proposed [Louvre portrait by Jivan Ram, 1830–1836](https://collections.louvre.fr/ark:/53355/cl010321503).
-Murasaki Shikibu, the Novelist, with Tsukioka Yoshitoshi’s 1876 portrait from Mirror of Women, Ancient and Modern is an art-approved candidate, but the replacement remains unresolved because her theme does not explain the current coin power.
-Keep the existing power fixed during the next character search.
-A proposed replacement must have a concrete thematic reason for converting the highest played rank into coins, as piracy supplied plunder for Sayyida.
+Begum Samru, the Mercenary, now occupies rank 12, using the user-proposed [Louvre portrait by Jivan Ram, 1830–1836](https://collections.louvre.fr/ark:/53355/cl010321503).
+Murasaki Shikibu, the Author, replaces Giustina Rocca at rank 8 in the print and play, using Tsukioka Yoshitoshi’s 1876 portrait from Mirror of Women, Ancient and Modern and the existing palace power.
+To address Murasaki's isolation, research either a new character who links her with another existing character or a replacement with documented connections to the existing cast.
+For this search, shared nationality, court service, or similar themes alone do not establish the required connection.
+Identify each supported personal, familial, political, or literary link, and distinguish kinship from evidence of personal contact.
+If revisiting the rank 12 replacement, keep its existing coin power fixed.
+A proposed rank 12 replacement must have a concrete thematic reason for converting the highest played rank into coins, as piracy supplied plunder for Sayyida.
 Preserve the feminist character concept by foregrounding the woman’s own authority, command, or enterprise.
 Hanaōgi was rejected because the proposed patronage framing did not meet that character concept.
 The standalone card is [murasakiShikibu.svg](b/murasakiShikibu.svg), with a [rendered PNG](b/murasakiShikibu.png) and [original artwork](sources/murasakiShikibu.jpg).
